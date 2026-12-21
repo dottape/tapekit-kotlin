@@ -1,5 +1,7 @@
 # TapeKit Kotlin
 
+[Unstream](https://unstream.app/) developed and maintains this library for [DotTape](https://dottape.dev/). It works independently of the Unstream player.
+
 An offline reader for a subset of [DotTape v0.1](https://dottape.dev/spec/v0.1/) on Android. Version 0.1.0 exposes metadata, side timing, signed 16-bit PCM samples and booklet artwork. The reader uses Android's JSON parser and requires an Android runtime.
 
 ## Add to an Android project

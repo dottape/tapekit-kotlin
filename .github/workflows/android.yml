@@ -30,10 +30,13 @@ jobs:
       - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin
-          java-version: '17'
+          java-version: '27'
+      - name: Install Android compile tools
+        run: >-
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-37.2' 'build-tools;37.0.0'
       - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
         with:
-          gradle-version: '9.1.0'
+          gradle-version: '9.9.4'
           # Restore dependencies only. CodeQL needs to observe fresh compilation.
           cache-read-only: ${{ github.ref != 'refs/heads/main' || github.event_name == 'pull_request' }}
           gradle-home-cache-includes: caches/modules-2

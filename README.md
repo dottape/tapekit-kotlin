@@ -38,7 +38,7 @@ The reader rejects unsupported profiles, portable v0.2, compressed audio, credit
 
 ## Build and test
 
-Use JDK 17, Gradle 9.1.0, Android SDK Platform 36 and Build Tools 36.0.0. Set `ANDROID_HOME` to the SDK location. The library targets Android API 30 and newer.
+Use JDK 27, Gradle 9.9.4, Android SDK Platform 37.2 and Build Tools 37.0.0. Set `ANDROID_HOME` to the SDK location. The library targets Android API 30 and newer.
 
 ```sh
 gradle assembleRelease assembleDebugAndroidTest lintDebug

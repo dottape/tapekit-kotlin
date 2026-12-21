@@ -1,5 +1,5 @@
 plugins {
-    id("com.android.library") version "9.0.1"
+    id("com.android.library") version "9.5.3"
 }
 
 group = "dev.dottape"
@@ -7,7 +7,8 @@ version = "0.1.0"
 
 android {
     namespace = "dev.dottape.tapekit"
-    compileSdk = 36
+    compileSdk { version = release(37) { minorApiLevel = 2 } }
+    buildToolsVersion = "37.0.0"
     defaultConfig {
         minSdk = 30
         testInstrumentationRunner = "dev.dottape.tapekit.ReaderCheck"
